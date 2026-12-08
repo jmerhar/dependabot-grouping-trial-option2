@@ -3,7 +3,7 @@ name = "trial"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-    "click>=8.0",
+    "click>=8.5.1",
     "rich>=13.0",
     "pyyaml>=6.0",
     "pydantic>=2.0",
